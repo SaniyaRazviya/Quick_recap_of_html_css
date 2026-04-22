@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card design</title>
+    <style>
+        *{
+            margin: 0;padding: 0;
+        }
+        body {
+            background-color: gray;
+            padding: 45px;
+
+        }
+
+
+        .card {
+            background-color: white;
+            width: 198px;
+            height: 344px;
+            border-radius: 7px;
+            padding: 0  0 64px 0;
+        }
+
+        .image {
+            padding: 5px;
+        }
+
+        .image img {
+            border-radius: 7px;
+        }
+        .content{
+            padding:7px 13px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .content p{
+            font-size: 13px;
+          color: gray;
+        }
+        .capsules{
+            padding: 0 28px;
+
+        }
+        .capsules span{
+            border: 2px solid gray;
+            padding: 0px 6px;
+            border-radius: 7px;
+            font-size: 12px;
+
+        }
+        /* border radius is for curving the edges */
+        .button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding:7px 15px;
+            border-radius: 15px ;
+            background-color: rgb(148, 179, 248);
+            color:blue;
+            font-size: 10px;
+            margin-top: 7px;
+            border: none;
+            width: 54px;
+            cursor:pointer;
+            place-content: center;
+
+
+        }
+        /* doubt?  bring it to center*/
+        .button button{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            text-align: center;
+            padding:7px 15px;
+            border-radius: 15px ;
+            background-color: rgb(148, 179, 248);
+            color:rgb(149, 149, 247);
+            font-size: 10px;
+            margin-top: 7px;
+            border: none;
+            width: 54px;
+            cursor:pointer;
+       }
+       .button button:hover{
+        background-color: rgb(148, 179, 248);
+        color:rgb(174, 174, 215);
+
+       }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <div class="image">
+            <img width="188" src="Acer_Wallpaper_04_3840x2400.jpg" alt="">
+        </div>
+        <div class="capsules">
+            <span>Nature</span>
+             <span>Lake</span>
+            
+        </div>
+
+        <div class="content">
+            <h2>Saniya</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae itaque repudiandae ea cum odio
+                blanditiis mollitia incidunt, ipsa dolorum, porro veniam id a!</p>
+        </div>
+        <div class="button">Read More</div>
+
+    </div>
+
+
+
+</body>
+
+</html>

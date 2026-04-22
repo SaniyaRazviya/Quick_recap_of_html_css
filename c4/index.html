@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title><!--here we are notcreatng another sylt sheet coz in html only we can use 
+    to make interactive in style we have all css-->
+    <style>
+        /*here is the syntax for h1 and p*/
+        h1 {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        p {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-style: italic;
+            font-weight: 500;
+            text-decoration: underline;
+            font-size: 10px;
+            color: brown;
+            background-color: aqua;
+            letter-spacing: normal;
+        }/*here 2 paras are defined to design to specific para we define a class selector then we declare it 
+        in a style*/
+        
+        
+        h2{
+            text-transform: uppercase;
+            text-decoration: underline;
+            text-decoration-color: aqua;
+            text-decoration-style: dashed;
+            text-indent: 45px;/*for positioning */
+            text-align: center;
+        }
+        .lorem25{
+            color:red;
+            border: 2px solid red;
+            width:45px;
+            text-overflow:ellipsis;
+            overflow: hidden;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>Fonts</h1>
+        <h2>About fonts</h2>
+        <p>This is a video on fonts</p>
+        <p class="lorem25">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum nulla nemo veritatis! Quam distinctio
+            repudiandae optio? Modi libero corporis, neque vel qui voluptatibus eius perferendis nesciunt illo. Eaque
+            sit iste optio, sunt dicta quis praesentium est unde illum fugiat odit at, vitae, quo perspiciatis aliquid?
+        </p>
+        <!-- here two p are present so we defined a selector in another para not to match the color -->
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Object Fit and Position</title>
+    <style>
+        .container{
+            height: 488px;
+            width: 466px;
+            /* background-color: brown; */
+            border: 2px solid black;
+            background-position: top right;
+            background-image: url("Screenshot 2024-07-02 150148.png");
+        }
+        img{
+            width: 466px;
+            height: 488px;
+            /* object-fit: contain; */
+            /* object-fit: cover; */
+            object-fit: fill; 
+            object-position: bottom right;
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- <img src="Screenshot 2024-07-02 150148.png" alt=""> -->
+    </div>
+    
+</body>
+</html>

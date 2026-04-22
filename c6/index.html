@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        html{
+            font-size: 12px;
+        }
+        
+        .box{
+            box-sizing: border-box;
+            border:2px solid black;
+            /* width: 2048px;      vw means viewport width means it  will take width of ur viewport ie device*/
+            width: 80vw;
+            height: 10vh;
+            margin: auto;/*means it will bring it to center if it is block element nt for inline element(span)*/
+            font-size: 1em;
+            background-color: aquamarine;
+        }
+        .container{
+            box-sizing: border-box;
+            border:2px solid black;
+            /* width: 2048px;      vw means viewport width means it  will take width of ur viewport ie device*/
+            width: 80vw;
+            margin: 23px auto;/*means it will bring it to center if it is block element nt for inline element(span)
+            23px denoted if we want space btwn two div ie vertical and auto for left to right*/
+            /* height: 80vh; */
+            min-height: 80vh;
+            /* font-size: 18px; */
+            background-color: aquamarine;
+
+        }
+        .container p {
+            /* font-size: 2em; */
+            /* font-size: 2rem; */
+           width: 50%;
+           border: 2px solid red;
+        }
+        .mycont{
+            /* background-color: red; */
+            box-sizing: border-box;
+            margin: 23px auto;
+            border:2px solid black;
+            color: yellow;
+            font-size: 22px;
+            /* width: 100vmin; */
+            width: 80vw;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">This is a box</div>
+    <div class="container">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium, facilis!</p>
+    </div>
+    <div class="mycont">this an another box</div>
+</body>
+</html>

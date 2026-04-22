@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Variables</title>
+    <!-- instead of declaring in every css style we can declare global variables(performs can hold bg urls,
+     string,numbers)so tht we can use them  -->
+    <style>
+        :root{
+            --color: purple;
+            
+            --seccolor: rgb(241, 129, 241);
+            --defpad: 23px;
+            --defop:0.2;
+
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .nav{
+            background-color: var(--color);
+        }
+        ul{
+            display: flex;
+        }
+        ul li{
+            opacity: var(--defop);
+            list-style: none;
+            padding: var(--defpad);
+            border: 2px solid var(--seccolor);
+
+        }
+        ul li:first-child{
+            --color: rgb(220, 199, 65);
+            background-color: var(--color);
+
+        }
+        /* now we can use them locally and can chng the color */
+        .container{
+            background-color: var(--seccolor);
+        }
+        
+
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+    <div class="container">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam vero itaque possimus cum. Fugiat earum porro
+        sed dignissimos rem ipsa dolorum cum numquam aliquid quo?
+    </div>
+
+</body>
+
+</html>
